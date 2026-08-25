@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rikko Gabriel — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Circuit board background canvas — sits behind all content -->
+  <canvas id="circuit-bg" aria-hidden="true"></canvas>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header id="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="#hero" class="logo" aria-label="Home">Kolriks<span class="logo-dot">.</span></a>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#about"     class="nav-link">About</a></li>
+        <li><a href="#skills"    class="nav-link">Skills</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact"   class="nav-link">Contact</a></li>
+      </ul>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero" aria-label="Introduction">
+    <div class="container hero-container">
+      <div class="hero-text">
+        <p class="hero-label fade-up">Hello, I'm</p>
+        <h1 class="hero-name fade-up delay-1">Rikko Gabriel<br /><span class="hero-name-accent">P. Pantaleon</span></h1>
+        <p class="hero-role fade-up delay-2">Web Developer <span class="role-sep">&amp;</span> Designer</p>
+        <p class="hero-description fade-up delay-3">
+          I build clean, responsive, and interactive web experiences —
+          turning ideas into polished digital products.
+        </p>
+        <div class="hero-actions fade-up delay-4">
+          <a href="#skills"  class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-ghost">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-image fade-up delay-2">
+        <div class="hero-avatar-wrap">
+          <img src="images/prof 1.jpg" alt="Rikko Gabriel Pantaleon — profile photo" class="hero-avatar" />
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span class="scroll-line"></span>
+      <span class="scroll-label">scroll</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="section" id="about" aria-label="About me">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">01 — About</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+
+      <div class="about-grid">
+
+        <!-- Carousel -->
+        <div class="carousel reveal" aria-label="Photo gallery">
+          <div class="carousel-track-wrapper">
+            <div class="carousel-track">
+              <div class="carousel-slide">
+                <img src="images/prof 2.png" alt="Rikko — photo 1" />
+              </div>
+              <div class="carousel-slide">
+                <img src="images/prof 3.jpg" alt="Rikko — photo 2" />
+              </div>
+              <div class="carousel-slide">
+                <img src="images/prof 4.jpg" alt="Rikko — photo 3" />
+              </div>
+            </div>
+          </div>
+          <button class="carousel-btn carousel-btn--prev" aria-label="Previous photo">&#8249;</button>
+          <button class="carousel-btn carousel-btn--next" aria-label="Next photo">&#8250;</button>
+          <div class="carousel-dots" role="tablist" aria-label="Photo indicators">
+            <span class="dot active" role="tab" aria-label="Photo 1" aria-selected="true"  data-index="0"></span>
+            <span class="dot"        role="tab" aria-label="Photo 2" aria-selected="false" data-index="1"></span>
+            <span class="dot"        role="tab" aria-label="Photo 3" aria-selected="false" data-index="2"></span>
+          </div>
+        </div>
+
+        <!-- About text -->
+        <div class="about-content reveal reveal-delay">
+          <p class="about-intro">
+            I am a third-year college student with a growing interest in technology, design, and
+            web development. Throughout my studies and personal projects, I have been
+            developing my skills in programming, creating websites, and building systems that are both functional and user-friendly.
+          </p>
+          <p class="about-body">
+            When I'm not coding, I tend to go on a ride, binge watch either movies or series anime included, playing online games,
+            read books to expound my vocabulary and understanding.
+          </p>
+
+          <p class="about-motto">"Learning is a lifetime commitment, once you start you can 
+            never stop learning."</p>
+
+          <div class="about-stats">
+            <div class="stat-chip">
+              <span class="stat-value">4+</span>
+              <span class="stat-label">Skills</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-value">3+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-value">87%</span>
+              <span class="stat-label">Dedication</span>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary">Get In Touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section class="section section-alt" id="skills" aria-label="Skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">02 — Skills</span>
+        <h2 class="section-title">What I Know</h2>
+      </div>
+      <p class="skills-hint reveal">Click a card to flip it and learn more</p>
+
+      <div class="skills-grid">
+
+        <div class="flashcard reveal" role="button" tabindex="0" aria-label="HTML and CSS skill card — click to flip">
+          <div class="flashcard-inner">
+            <div class="flashcard-front">
+              <div class="skill-icon">
+                <img src="images/Icons/globe.svg" alt="Globe icon" />
+              </div>
+              <h3>HTML &amp; CSS</h3>
+              <span class="flip-hint">Click to learn more</span>
+            </div>
+            <div class="flashcard-back">
+              <h3>HTML &amp; CSS</h3>
+              <p>Proficient in semantic HTML5 and responsive layouts with CSS3, Flexbox, and Grid. Comfortable with animations and accessibility best practices.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flashcard reveal reveal-delay" role="button" tabindex="0" aria-label="JavaScript skill card — click to flip">
+          <div class="flashcard-inner">
+            <div class="flashcard-front">
+              <div class="skill-icon">
+                <img src="images/Icons/zap.svg" alt="Zap icon" />
+              </div>
+              <h3>JavaScript</h3>
+              <span class="flip-hint">Click to learn more</span>
+            </div>
+            <div class="flashcard-back">
+              <h3>JavaScript</h3>
+              <p>Skilled in ES6+ JavaScript including DOM manipulation, async/await, fetch API, and building interactive dynamic interfaces from scratch.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flashcard reveal reveal-delay" role="button" tabindex="0" aria-label="UI Design skill card — click to flip">
+          <div class="flashcard-inner">
+            <div class="flashcard-front">
+              <div class="skill-icon">
+                <img src="images/Icons/palette.svg" alt="Palette icon" />
+              </div>
+              <h3>UI Design</h3>
+              <span class="flip-hint">Click to learn more</span>
+            </div>
+            <div class="flashcard-back">
+              <h3>UI Design</h3>
+              <p>Experienced in designing clean, user-friendly interfaces using hierarchy, spacing, and color theory to craft great user experiences.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flashcard reveal reveal-delay-2" role="button" tabindex="0" aria-label="Tools skill card — click to flip">
+          <div class="flashcard-inner">
+            <div class="flashcard-front">
+              <div class="skill-icon">
+                <img src="images/Icons/toolbox.svg" alt="Toolbox icon" />
+              </div>
+              <h3>Tools</h3>
+              <span class="flip-hint">Click to learn more</span>
+            </div>
+            <div class="flashcard-back">
+              <h3>Tools</h3>
+              <p>Daily toolkit includes Git &amp; GitHub for version control, VS Code as primary editor, Figma for design mockups, and DevTools for debugging.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION SECTION ===== -->
+  <section class="section" id="education" aria-label="Education">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">03 — Education</span>
+        <h2 class="section-title">Where I Studied</h2>
+      </div>
+
+      <div class="timeline">
+
+        <!-- Education 1 -->
+        <article class="timeline-item reveal">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-date">
+                <img src="images/Icons/timeline.svg" alt="" />
+                <span>2023 — present</span>
+              </span>
+              <span class="timeline-badge">
+                <img src="images/Icons/badge.svg" alt="" />
+                <span>In Progress</span>
+              </span>
+            </div>
+            <h3 class="timeline-role">
+              <img src="images/Icons/graduation-cap.svg" alt="" />
+              <span>Bachelor of Science in Information Technology</span>
+            </h3>
+            <p class="timeline-company">
+              <img src="images/Icons/university.svg" alt="" />
+              <span>St. Cecilia's College - Cebu Inc.</span>
+            </p>
+            <p class="timeline-desc">
+              <img src="images/Icons/toolbox.svg" alt="" />
+              <span>Bachelor of Science in Information Technology</span>
+            </p>
+            <div class="timeline-tags">
+              <span class="tag">Web Development</span>
+              <span class="tag">UI/UX</span>
+              <span class="tag">Databases</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Education 2 -->
+        <article class="timeline-item reveal">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-date">
+                <img src="images/Icons/timeline.svg" alt="" />
+                <span>2022 — 2023</span>
+              </span>
+              <span class="timeline-badge">
+                <img src="images/Icons/badge.svg" alt="" />
+                <span>NC II Certificate</span>
+              </span>
+            </div>
+            <h3 class="timeline-role">
+              <img src="images/Icons/graduation-cap.svg" alt="" />
+              <span>National Certificate in Computer System Servicing II</span>
+            </h3>
+            <p class="timeline-company">
+              <img src="images/Icons/university.svg" alt="" />
+              <span>Technical Educational And Skills Development Authority</span>
+            </p>
+            <p class="timeline-desc">
+              <img src="images/Icons/toolbox.svg" alt="" />
+              <span>National Certificate in Computer System Servicing II</span>
+            </p>
+            <div class="timeline-tags">
+              <span class="tag">Hardware Servicing</span>
+              <span class="tag">Computer System Servicing</span>
+              <span class="tag">Back-up and Retrieve Data</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Education 3 -->
+        <article class="timeline-item reveal reveal-delay">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-date">
+                <img src="images/Icons/timeline.svg" alt="" />
+                <span>2022 — 2023</span>
+              </span>
+              <span class="timeline-badge">
+                <img src="images/Icons/badge.svg" alt="" />
+                <span>Senior High</span>
+              </span>
+            </div>
+            <h3 class="timeline-role">
+              <img src="images/Icons/graduation-cap.svg" alt="" />
+              <span>Home Economics - Strand Senior High</span>
+            </h3>
+            <p class="timeline-company">
+              <img src="images/Icons/university.svg" alt="" />
+              <span>St. Cecilia's College - Cebu Inc.</span>
+            </p>
+            <p class="timeline-desc">
+              <img src="images/Icons/toolbox.svg" alt="" />
+              <span>Home Economics - Cookery</span>
+            </p>
+            <div class="timeline-tags">
+              <span class="tag">Table Setting</span>
+              <span class="tag">Cooking</span>
+              <span class="tag">Dining Etiquette</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="section section-alt" id="contact" aria-label="Contact">
+    <div class="container">
+      <div class="contact-layout">
+
+        <div class="contact-left reveal">
+          <span class="section-tag">04 — Contact</span>
+          <h2 class="contact-headline">Let's Work<br /><span class="headline-accent">Together</span></h2>
+          <p class="contact-body">
+            Have a project in mind, want to collaborate, or just want to say hi?
+            I'd love to hear from you.
+          </p>
+
+          <ul class="contact-links" aria-label="Contact links">
+            <li>
+              <a href="https://accounts.google.com/ServiceLogin?service=mail" class="contact-link" aria-label="Send email">
+                <span class="contact-link-icon" aria-hidden="true">✉</span>
+                <span>rikkogpantaleon@gmail.com</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/Rikkogab" target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="GitHub profile">
+                <span class="contact-link-icon" aria-hidden="true">⌥</span>
+                <span>github.com/Rikkogab</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/me" target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="Facebook page">
+                <span class="contact-link-icon" aria-hidden="true">f</span>
+                <span>Rikko Pantaleon</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="contact-right reveal reveal-delay">
+          <form class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text"  id="name"    name="name"    placeholder="Your Name"       required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email"   name="email"   placeholder="your@email.com"  required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea           id="message" name="message" placeholder="Your message..." required rows="5"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <div class="back-to-top-wrap">
+    <a href="#hero" class="back-to-top" aria-label="Back to top">
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+           stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+           aria-hidden="true">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+      <span>Back to Top</span>
+    </a>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="footer-name">Rikko Gabriel P. Pantaleon</span>
+        <span class="footer-role">Web Developer &amp; Designer</span>
+      </div>
+      <ul class="footer-social" aria-label="Social links">
+        <li><a href="https://github.com/Rikkogab"            target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a></li>
+        <li><a href="https://www.facebook.com/your.facebook"  target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a></li>
+        <li><a href="mailto:rikkogpantaleon@gmail.com"                                                  aria-label="Email">Email</a></li>
+      </ul>
+      <p class="footer-copy">&copy; <span id="year"></span> Rikko Gabriel P. Pantaleon . All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
