@@ -23,6 +23,7 @@
         <li><a href="#about"     class="nav-link">About</a></li>
         <li><a href="#skills"    class="nav-link">Skills</a></li>
         <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#projects"  class="nav-link">Projects</a></li>
         <li><a href="#contact"   class="nav-link">Contact</a></li>
       </ul>
 
@@ -52,7 +53,7 @@
       </div>
       <div class="hero-image fade-up delay-2">
         <div class="hero-avatar-wrap">
-          <img src="images/prof 1.jpg" alt="Rikko Gabriel Pantaleon — profile photo" class="hero-avatar" />
+          <img src="images/prof 2.jpg" alt="Rikko Gabriel Pantaleon — profile photo" class="hero-avatar" />
         </div>
       </div>
     </div>
@@ -72,28 +73,9 @@
 
       <div class="about-grid">
 
-        <!-- Carousel -->
-        <div class="carousel reveal" aria-label="Photo gallery">
-          <div class="carousel-track-wrapper">
-            <div class="carousel-track">
-              <div class="carousel-slide">
-                <img src="images/prof 2.png" alt="Rikko — photo 1" />
-              </div>
-              <div class="carousel-slide">
-                <img src="images/prof 3.jpg" alt="Rikko — photo 2" />
-              </div>
-              <div class="carousel-slide">
-                <img src="images/prof 4.jpg" alt="Rikko — photo 3" />
-              </div>
-            </div>
-          </div>
-          <button class="carousel-btn carousel-btn--prev" aria-label="Previous photo">&#8249;</button>
-          <button class="carousel-btn carousel-btn--next" aria-label="Next photo">&#8250;</button>
-          <div class="carousel-dots" role="tablist" aria-label="Photo indicators">
-            <span class="dot active" role="tab" aria-label="Photo 1" aria-selected="true"  data-index="0"></span>
-            <span class="dot"        role="tab" aria-label="Photo 2" aria-selected="false" data-index="1"></span>
-            <span class="dot"        role="tab" aria-label="Photo 3" aria-selected="false" data-index="2"></span>
-          </div>
+        <!-- Static profile photo -->
+        <div class="about-photo reveal">
+          <img src="images/prof 2.jpg" alt="Rikko Gabriel — profile photo" />
         </div>
 
         <!-- About text -->
@@ -327,13 +309,91 @@
     </div>
   </section>
 
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section class="section section-alt" id="projects" aria-label="Projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">04 — Projects</span>
+        <h2 class="section-title">What I've Built</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card reveal">
+          <div class="project-img-wrap">
+            <img src="images/Pregnancy .png" alt="Project One screenshot" class="project-img" />
+            <div class="project-overlay" aria-hidden="true"></div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <h3 class="project-title">Project One</h3>
+            <p class="project-desc">Nurtura is a maternal health system designed to help organize and manage important information related to pregnancy and maternal care. It aims to make health records, appointments, and other maternal health information easier to access and manage. The system addresses the problem of scattered or difficult-to-manage health information by providing a centralized platform.
+              Building Nurtura helped me improve my skills in database management, system design, user interface development, and creating a system focused on real-world healthcare needs.
+            </p>
+            <div class="project-links">
+              <a href="#" class="btn btn-primary btn-sm" aria-label="View live demo of Project One">Live Demo</a>
+              <a href="#" class="btn btn-ghost btn-sm"   aria-label="View GitHub repo of Project One">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal reveal-delay">
+          <div class="project-img-wrap">
+            <img src="images/KaraokeNight.jfif" alt="Project Two screenshot" class="project-img" />
+            <div class="project-overlay" aria-hidden="true"></div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <h3 class="project-title">Project Two</h3>
+            <p class="project-desc">Karaoke Night is an online karaoke room reservation system that allows customers to view available rooms, choose a preferred schedule, and make reservations online. It helps solve the inconvenience of manual bookings and reduces scheduling conflicts by organizing reservations in one system.
+              Building Karaoke Night helped me develop my skills in creating reservation systems, managing databases, designing user-friendly interfaces, and understanding how technology can improve everyday business operations.
+            </p>
+            <div class="project-links">
+              <a href="#" class="btn btn-primary btn-sm" aria-label="View live demo of Project Two">Live Demo</a>
+              <a href="#" class="btn btn-ghost btn-sm"   aria-label="View GitHub repo of Project Two">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal reveal-delay-2">
+          <div class="project-img-wrap">
+            <img src="images/prof 2.png" alt="Project Three screenshot" class="project-img" />
+            <div class="project-overlay" aria-hidden="true"></div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <h3 class="project-title">Project Three</h3>
+            <p class="project-desc">Add your project description here — what it does, what problem it solves, and what you learned building it.</p>
+            <div class="project-links">
+              <a href="#" class="btn btn-primary btn-sm" aria-label="View live demo of Project Three">Live Demo</a>
+              <a href="#" class="btn btn-ghost btn-sm"   aria-label="View GitHub repo of Project Three">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
   <!-- ===== CONTACT SECTION ===== -->
   <section class="section section-alt" id="contact" aria-label="Contact">
     <div class="container">
       <div class="contact-layout">
 
         <div class="contact-left reveal">
-          <span class="section-tag">04 — Contact</span>
+          <span class="section-tag">05 — Contact</span>
           <h2 class="contact-headline">Let's Work<br /><span class="headline-accent">Together</span></h2>
           <p class="contact-body">
             Have a project in mind, want to collaborate, or just want to say hi?

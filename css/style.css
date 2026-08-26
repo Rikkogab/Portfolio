@@ -492,6 +492,28 @@ button { font-family: inherit; cursor: pointer; }
   align-items: start;
 }
 
+/* Static profile photo replacing the carousel */
+.about-photo {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  width: 100%;
+}
+
+.about-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  border-radius: var(--radius-lg);
+  transition: transform var(--t-slow) var(--ease);
+}
+
+.about-photo:hover img {
+  transform: scale(1.03);
+}
+
 .about-intro {
   font-size: 1.08rem;
   color: var(--text);
@@ -962,6 +984,100 @@ button { font-family: inherit; cursor: pointer; }
 }
 
 /* ============================================================
+   PROJECTS SECTION
+============================================================ */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+}
+
+.project-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition:
+    border-color var(--t-base) var(--ease),
+    transform    var(--t-base) var(--ease),
+    box-shadow   var(--t-base) var(--ease);
+}
+
+.project-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-5px);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.4);
+}
+
+.project-img-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.project-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.5s var(--ease);
+}
+
+.project-card:hover .project-img {
+  transform: scale(1.06);
+}
+
+.project-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(11, 17, 32, 0.55), transparent);
+  opacity: 0;
+  transition: opacity var(--t-base) var(--ease);
+}
+
+.project-card:hover .project-overlay {
+  opacity: 1;
+}
+
+.project-info {
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: var(--space-sm);
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.project-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-top: 2px;
+}
+
+.project-desc {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+  flex: 1;
+}
+
+.project-links {
+  display: flex;
+  gap: var(--space-sm);
+  margin-top: var(--space-sm);
+}
+
+/* ============================================================
    CONTACT SECTION
 ============================================================ */
 .contact-layout {
@@ -1241,6 +1357,7 @@ button { font-family: inherit; cursor: pointer; }
 
   .hero-avatar-wrap { width: 160px; height: 160px; }
   .skills-grid      { grid-template-columns: repeat(2, 1fr); }
+  .projects-grid    { grid-template-columns: repeat(2, 1fr); }
   .contact-layout   { grid-template-columns: 1fr; }
 
   .footer-inner {
@@ -1298,6 +1415,7 @@ button { font-family: inherit; cursor: pointer; }
 
   .section       { padding: var(--space-2xl) 0; }
   .skills-grid   { grid-template-columns: 1fr 1fr; gap: var(--space-md); }
+  .projects-grid { grid-template-columns: 1fr; }
   .flashcard     { height: 200px; }
   .timeline      { padding-left: 20px; }
   .timeline-card { padding: var(--space-md) var(--space-lg); }
